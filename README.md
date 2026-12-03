@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="profile-summary-card-output/minimal/3-stats.svg?v=ed7d534d" width="49.4%" alt="GitHub stats" />
+  <img src="profile-summary-card-output/minimal/3-stats.svg?v=06a2f8d5" width="49.4%" alt="GitHub stats" />
   <img src="profile-summary-card-output/minimal/4-productive-time.svg?v=cb231218" width="49.4%" alt="Commits by hour" />
 </p>
 
